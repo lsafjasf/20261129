@@ -1,0 +1,59 @@
+{
+  "ptt_sector": 2,
+  "pgcit_sector": 3,
+  "vts_last_sector": 1000,
+  "title_vobs_start_sector": 900,
+  "titles": [
+    {
+      "parts": [
+        { "pgcn": 1, "pgn": 1 },
+        { "pgcn": 1, "pgn": 2 },
+        { "pgcn": 1, "pgn": 3 }
+      ]
+    }
+  ],
+  "pgcs": [
+    {
+      "duration_ticks": 4050000,
+      "programs": [1, 2, 4],
+      "cells": [
+        {
+          "block_mode": 0,
+          "block_type": 0,
+          "duration_ticks": 900000,
+          "first_sector": 100,
+          "last_sector": 199,
+          "vob_id": 1,
+          "vob_cell_id": 1
+        },
+        {
+          "block_mode": 1,
+          "block_type": 1,
+          "duration_ticks": 1800000,
+          "first_sector": 300,
+          "last_sector": 399,
+          "vob_id": 1,
+          "vob_cell_id": 2
+        },
+        {
+          "block_mode": 3,
+          "block_type": 1,
+          "duration_ticks": 1800000,
+          "first_sector": 500,
+          "last_sector": 599,
+          "vob_id": 1,
+          "vob_cell_id": 3
+        },
+        {
+          "block_mode": 0,
+          "block_type": 0,
+          "duration_ticks": 1350000,
+          "first_sector": 700,
+          "last_sector": 799,
+          "vob_id": 1,
+          "vob_cell_id": 4
+        }
+      ]
+    }
+  ]
+}
