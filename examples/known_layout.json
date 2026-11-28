@@ -1,0 +1,181 @@
+{
+  "markers": [
+    {
+      "id": "M0",
+      "symbol": "S0",
+      "position": [
+        -0.45,
+        -0.3,
+        -0.1
+      ]
+    },
+    {
+      "id": "M1",
+      "symbol": "S1",
+      "position": [
+        0.45,
+        -0.3,
+        0.12
+      ]
+    },
+    {
+      "id": "M2",
+      "symbol": "S2",
+      "position": [
+        0.45,
+        0.3,
+        -0.08
+      ]
+    },
+    {
+      "id": "M3",
+      "symbol": "S3",
+      "position": [
+        -0.45,
+        0.3,
+        0.15
+      ]
+    },
+    {
+      "id": "M4",
+      "symbol": "S4",
+      "position": [
+        0,
+        0,
+        0.35
+      ]
+    },
+    {
+      "id": "M5",
+      "symbol": "S5",
+      "position": [
+        0.05,
+        -0.05,
+        -0.35
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "id": "cam0",
+      "width": 640,
+      "height": 480,
+      "intrinsics": {
+        "fx": 800,
+        "fy": 800,
+        "cx": 320,
+        "cy": 240
+      },
+      "observations": [
+        {
+          "marker": "M0",
+          "u": 193.40774786605385,
+          "v": 150.06676460640142,
+          "confidence": 1,
+          "symbol": "S0"
+        },
+        {
+          "marker": "M1",
+          "u": 429.4659637863855,
+          "v": 161.51712267679886,
+          "confidence": 1,
+          "symbol": "S1"
+        },
+        {
+          "marker": "M2",
+          "u": 447.7492040166544,
+          "v": 323.8649996965777,
+          "confidence": 1,
+          "symbol": "S2"
+        },
+        {
+          "marker": "M3",
+          "u": 190.83583884546002,
+          "v": 322.3621873147629,
+          "confidence": 1,
+          "symbol": "S3"
+        },
+        {
+          "marker": "M4",
+          "u": 303.11866264730065,
+          "v": 240,
+          "confidence": 1,
+          "symbol": "S4"
+        },
+        {
+          "marker": "M5",
+          "u": 356.99582753824757,
+          "v": 224.12513705326256,
+          "confidence": 1,
+          "symbol": "S5"
+        }
+      ]
+    },
+    {
+      "id": "cam1",
+      "width": 640,
+      "height": 480,
+      "intrinsics": {
+        "fx": 800,
+        "fy": 800,
+        "cx": 320,
+        "cy": 240
+      },
+      "observations": [
+        {
+          "marker": "M0",
+          "u": 186.26649625672044,
+          "v": 152.92163622548674,
+          "confidence": 1,
+          "symbol": "S0"
+        },
+        {
+          "marker": "M1",
+          "u": 453.1573668068205,
+          "v": 154.33995475004428,
+          "confidence": 1,
+          "symbol": "S1"
+        },
+        {
+          "marker": "M2",
+          "u": 451.7876576443905,
+          "v": 331.47878310750264,
+          "confidence": 1,
+          "symbol": "S2"
+        },
+        {
+          "marker": "M3",
+          "u": 209.83375427531448,
+          "v": 322.2207768139611,
+          "confidence": 1,
+          "symbol": "S3"
+        },
+        {
+          "marker": "M4",
+          "u": 338.03215071398336,
+          "v": 242.56899480226355,
+          "confidence": 1,
+          "symbol": "S4"
+        },
+        {
+          "marker": "M5",
+          "u": 313.05933526339203,
+          "v": 219.97014736643945,
+          "confidence": 1,
+          "symbol": "S5"
+        }
+      ]
+    }
+  ],
+  "scale": {
+    "type": "marker_distance",
+    "marker_a": "M0",
+    "marker_b": "M1",
+    "meters": 1
+  },
+  "reference_camera": "cam0",
+  "options": {
+    "reprojection_tolerance_px": 3,
+    "ambiguity_error_ratio": 1.35
+  }
+}
