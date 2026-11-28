@@ -1,0 +1,394 @@
+{
+  "thresholds": {
+    "maxAngleDeg": 15,
+    "maxDistErrM": 0.5,
+    "maxSplErrDb": 2,
+    "audibleSplDb": 0,
+    "minWeight": 0.0001
+  },
+  "layouts": [
+    {
+      "name": "layoutA",
+      "speakers": [
+        {
+          "id": "A_FL",
+          "pos": {
+            "x": -2,
+            "y": 0,
+            "z": 2
+          },
+          "layer": "top",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "A_FR",
+          "pos": {
+            "x": 2,
+            "y": 0,
+            "z": 2
+          },
+          "layer": "top",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "A_ML",
+          "pos": {
+            "x": -2,
+            "y": 0,
+            "z": 0
+          },
+          "layer": "middle",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "A_MR",
+          "pos": {
+            "x": 2,
+            "y": 0,
+            "z": 0
+          },
+          "layer": "middle",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "A_BL",
+          "pos": {
+            "x": -2,
+            "y": 0,
+            "z": -2
+          },
+          "layer": "bottom",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "A_BR",
+          "pos": {
+            "x": 2,
+            "y": 0,
+            "z": -2
+          },
+          "layer": "bottom",
+          "active": true,
+          "gainDb": 0
+        }
+      ]
+    },
+    {
+      "name": "layoutB",
+      "speakers": [
+        {
+          "id": "B_TL",
+          "pos": {
+            "x": -2,
+            "y": 0,
+            "z": -2
+          },
+          "layer": "top",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "B_TR",
+          "pos": {
+            "x": 2,
+            "y": 0,
+            "z": -2
+          },
+          "layer": "top",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "B_ML",
+          "pos": {
+            "x": -2,
+            "y": 0,
+            "z": 0
+          },
+          "layer": "middle",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "B_MR",
+          "pos": {
+            "x": 2,
+            "y": 0,
+            "z": 0
+          },
+          "layer": "middle",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "B_BL",
+          "pos": {
+            "x": -2,
+            "y": 0,
+            "z": 2
+          },
+          "layer": "bottom",
+          "active": true,
+          "gainDb": 0
+        },
+        {
+          "id": "B_BR",
+          "pos": {
+            "x": 2,
+            "y": 0,
+            "z": 2
+          },
+          "layer": "bottom",
+          "active": true,
+          "gainDb": 0
+        }
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "id": "obj_stable",
+      "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "gainDb": 0,
+      "splDb": 72,
+      "refDist": 2,
+      "minLayer": "middle",
+      "preferredLayer": "middle"
+    },
+    {
+      "id": "obj_front_high",
+      "target": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "gainDb": 0,
+      "splDb": 75,
+      "refDist": 2,
+      "minLayer": "top",
+      "preferredLayer": "top"
+    },
+    {
+      "id": "obj_center_mid",
+      "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "gainDb": 0,
+      "splDb": 70,
+      "refDist": 2,
+      "minLayer": "middle",
+      "preferredLayer": "middle"
+    },
+    {
+      "id": "obj_far_low",
+      "target": {
+        "x": 0,
+        "y": 0,
+        "z": -2
+      },
+      "gainDb": 0,
+      "splDb": 65,
+      "refDist": 2,
+      "minLayer": "bottom",
+      "preferredLayer": "bottom"
+    },
+    {
+      "id": "obj_quiet",
+      "target": {
+        "x": -1.5,
+        "y": 0,
+        "z": 1.5
+      },
+      "gainDb": 0,
+      "splDb": 10,
+      "refDist": 2.12,
+      "minLayer": "middle",
+      "preferredLayer": "top"
+    }
+  ],
+  "rendered": [
+    {
+      "objectId": "obj_stable",
+      "layoutName": "layoutA",
+      "contributions": [
+        {
+          "speakerId": "A_ML",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "A_MR",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "middle",
+      "degraded": false,
+      "measuredSplDb": 72
+    },
+    {
+      "objectId": "obj_stable",
+      "layoutName": "layoutB",
+      "contributions": [
+        {
+          "speakerId": "B_ML",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "B_MR",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "middle",
+      "degraded": false,
+      "measuredSplDb": 72
+    },
+    {
+      "objectId": "obj_front_high",
+      "layoutName": "layoutA",
+      "contributions": [
+        {
+          "speakerId": "A_FL",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "A_FR",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "top",
+      "degraded": false,
+      "measuredSplDb": 75
+    },
+    {
+      "objectId": "obj_front_high",
+      "layoutName": "layoutB",
+      "contributions": [
+        {
+          "speakerId": "B_TL",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "B_TR",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "top",
+      "degraded": false,
+      "measuredSplDb": 75
+    },
+    {
+      "objectId": "obj_center_mid",
+      "layoutName": "layoutA",
+      "contributions": [
+        {
+          "speakerId": "A_ML",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "A_MR",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "middle",
+      "degraded": false,
+      "measuredSplDb": 70
+    },
+    {
+      "objectId": "obj_center_mid",
+      "layoutName": "layoutB",
+      "contributions": [
+        {
+          "speakerId": "B_ML",
+          "weight": 0.99
+        },
+        {
+          "speakerId": "B_MR",
+          "weight": 0.15
+        }
+      ],
+      "layerUsed": "middle",
+      "degraded": false,
+      "measuredSplDb": 70
+    },
+    {
+      "objectId": "obj_far_low",
+      "layoutName": "layoutA",
+      "contributions": [
+        {
+          "speakerId": "A_BL",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "A_BR",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "bottom",
+      "degraded": false,
+      "measuredSplDb": 65
+    },
+    {
+      "objectId": "obj_far_low",
+      "layoutName": "layoutB",
+      "contributions": [
+        {
+          "speakerId": "B_ML",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "B_MR",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "middle",
+      "degraded": true,
+      "degradeReason": "bottom speakers offline, folded up",
+      "measuredSplDb": 60
+    },
+    {
+      "objectId": "obj_quiet",
+      "layoutName": "layoutA",
+      "contributions": [
+        {
+          "speakerId": "A_FL",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "A_ML",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "top",
+      "degraded": false,
+      "measuredSplDb": 10
+    },
+    {
+      "objectId": "obj_quiet",
+      "layoutName": "layoutB",
+      "contributions": [
+        {
+          "speakerId": "B_BR",
+          "weight": 0.707
+        },
+        {
+          "speakerId": "B_MR",
+          "weight": 0.707
+        }
+      ],
+      "layerUsed": "bottom",
+      "degraded": true,
+      "degradeReason": "top layer missing, folded to bottom",
+      "measuredSplDb": 10
+    }
+  ]
+}
