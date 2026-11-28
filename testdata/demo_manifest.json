@@ -1,0 +1,156 @@
+{
+  "packageId": "urn:uuid:b1f0c2a4-7d3e-4a91-9c22-1a2b3c4d5e6f",
+  "label": "FEATURE-2026-week48-encrypted-DCP",
+  "assets": [
+    {
+      "id": "assetmap",
+      "file": "ASSETMAP.xml",
+      "kind": "assetmap",
+      "size": 4096,
+      "actualSize": 4096,
+      "packedHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "actualHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "encrypted": false
+    },
+    {
+      "id": "pkl",
+      "file": "PKL.xml",
+      "kind": "pkl",
+      "size": 6144,
+      "actualSize": 6144,
+      "packedHash": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+      "actualHash": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+      "encrypted": false
+    },
+    {
+      "id": "cpl",
+      "file": "CPL.xml",
+      "kind": "cpl",
+      "size": 8192,
+      "actualSize": 8192,
+      "packedHash": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+      "actualHash": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+      "encrypted": false
+    },
+    {
+      "id": "reel1-video",
+      "file": "j2c_reel1.mxf",
+      "kind": "mxf.video",
+      "size": 128849018880,
+      "actualSize": 128849018880,
+      "packedHash": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "actualHash": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "encrypted": true,
+      "keyId": "urn:uuid:k1000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "reel1-audio",
+      "file": "pcm_reel1.mxf",
+      "kind": "mxf.audio",
+      "size": 10737418240,
+      "actualSize": 10737418240,
+      "packedHash": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "actualHash": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "encrypted": true,
+      "keyId": "urn:uuid:k1000000-0000-4000-8000-000000000002"
+    },
+    {
+      "id": "reel2-video",
+      "file": "j2c_reel2.mxf",
+      "kind": "mxf.video",
+      "size": 96636764160,
+      "actualSize": 96636764160,
+      "packedHash": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "actualHash": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "encrypted": true,
+      "keyId": "urn:uuid:k1000000-0000-4000-8000-000000000003"
+    }
+  ],
+  "composition": {
+    "id": "urn:uuid:c2000000-0000-4000-8000-0000000000aa",
+    "contentTitleText": "Midnight Reel (SMPTE DCP, encrypted)",
+    "reels": [
+      {
+        "id": "reel-1",
+        "resources": [
+          { "assetId": "reel1-video", "keyId": "urn:uuid:k1000000-0000-4000-8000-000000000001" },
+          { "assetId": "reel1-audio", "keyId": "urn:uuid:k1000000-0000-4000-8000-000000000002" }
+        ]
+      },
+      {
+        "id": "reel-2",
+        "resources": [
+          { "assetId": "reel2-video", "keyId": "urn:uuid:k1000000-0000-4000-8000-000000000003" }
+        ]
+      }
+    ]
+  },
+  "kdm": {
+    "id": "urn:uuid:d3000000-0000-4000-8000-0000000000bb",
+    "cplId": "urn:uuid:c2000000-0000-4000-8000-0000000000aa",
+    "recipients": [
+      {
+        "projectorId": "proj-sh-01",
+        "certThumbprint": "sha256:tp-sh01-sh01-sh01-sh01-sh01-sh01-sh01-sh01-sh",
+        "certIssuer": "CN=DemoCinemaIssuer-1",
+        "certSerial": "serial-sh-01",
+        "deliveredKeyIds": [
+          "urn:uuid:k1000000-0000-4000-8000-000000000001",
+          "urn:uuid:k1000000-0000-4000-8000-000000000002",
+          "urn:uuid:k1000000-0000-4000-8000-000000000003"
+        ]
+      },
+      {
+        "projectorId": "proj-sh-02",
+        "certThumbprint": "",
+        "certIssuer": "",
+        "certSerial": "",
+        "deliveredKeyIds": [
+          "urn:uuid:k1000000-0000-4000-8000-000000000001",
+          "urn:uuid:k1000000-0000-4000-8000-000000000002",
+          "urn:uuid:k1000000-0000-4000-8000-000000000003"
+        ]
+      },
+      {
+        "projectorId": "proj-bj-01",
+        "certThumbprint": "sha256:tp-bj01-bj01-bj01-bj01-bj01-bj01-bj01-bj01-bj",
+        "certIssuer": "CN=DemoCinemaIssuer-1",
+        "certSerial": "serial-bj-01",
+        "deliveredKeyIds": [
+          "urn:uuid:k1000000-0000-4000-8000-000000000001",
+          "urn:uuid:k1000000-0000-4000-8000-000000000002"
+        ]
+      }
+    ]
+  },
+  "projectors": [
+    {
+      "id": "proj-sh-01",
+      "name": "IMB-SH-Hall-3",
+      "venue": "Shanghai Grand Cinema",
+      "certThumbprint": "sha256:tp-sh01-sh01-sh01-sh01-sh01-sh01-sh01-sh01-sh",
+      "inRelease": true
+    },
+    {
+      "id": "proj-sh-02",
+      "name": "IMB-SH-Hall-7",
+      "venue": "Shanghai Grand Cinema",
+      "certThumbprint": "sha256:tp-sh02-sh02-sh02-sh02-sh02-sh02-sh02-sh02-sh",
+      "inRelease": true
+    },
+    {
+      "id": "proj-bj-01",
+      "name": "IMB-BJ-Hall-1",
+      "venue": "Beijing Lightbox",
+      "certThumbprint": "sha256:tp-bj01-bj01-bj01-bj01-bj01-bj01-bj01-bj01-bj",
+      "inRelease": true
+    },
+    {
+      "id": "proj-gz-01",
+      "name": "IMB-GZ-Hall-2",
+      "venue": "Guangzhou Riverside",
+      "certThumbprint": "sha256:tp-gz01-gz01-gz01-gz01-gz01-gz01-gz01-gz01-gz",
+      "inRelease": false
+    }
+  ]
+}

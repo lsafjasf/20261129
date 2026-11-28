@@ -1,0 +1,76 @@
+{
+  "packageId": "urn:uuid:a0000000-0000-4000-8000-000000000001",
+  "label": "TRAILER-2026-clean-encrypted-DCP",
+  "assets": [
+    {
+      "id": "cpl",
+      "file": "CPL.xml",
+      "kind": "cpl",
+      "size": 4096,
+      "actualSize": 4096,
+      "packedHash": "sha256:01",
+      "actualHash": "sha256:01",
+      "encrypted": false
+    },
+    {
+      "id": "trailer-video",
+      "file": "j2c_trailer.mxf",
+      "kind": "mxf.video",
+      "size": 5368709120,
+      "actualSize": 5368709120,
+      "packedHash": "sha256:02",
+      "actualHash": "sha256:02",
+      "encrypted": true,
+      "keyId": "urn:uuid:k2000000-0000-4000-8000-000000000001"
+    },
+    {
+      "id": "trailer-audio",
+      "file": "pcm_trailer.mxf",
+      "kind": "mxf.audio",
+      "size": 536870912,
+      "actualSize": 536870912,
+      "packedHash": "sha256:03",
+      "actualHash": "sha256:03",
+      "encrypted": true,
+      "keyId": "urn:uuid:k2000000-0000-4000-8000-000000000002"
+    }
+  ],
+  "composition": {
+    "id": "urn:uuid:c2000000-0000-4000-8000-000000000001",
+    "contentTitleText": "Festival Trailer (encrypted)",
+    "reels": [
+      {
+        "id": "reel-1",
+        "resources": [
+          { "assetId": "trailer-video", "keyId": "urn:uuid:k2000000-0000-4000-8000-000000000001" },
+          { "assetId": "trailer-audio", "keyId": "urn:uuid:k2000000-0000-4000-8000-000000000002" }
+        ]
+      }
+    ]
+  },
+  "kdm": {
+    "id": "urn:uuid:d3000000-0000-4000-8000-000000000001",
+    "cplId": "urn:uuid:c2000000-0000-4000-8000-000000000001",
+    "recipients": [
+      {
+        "projectorId": "proj-sh-01",
+        "certThumbprint": "sha256:tp-sh01",
+        "certIssuer": "CN=DemoCinemaIssuer-1",
+        "certSerial": "serial-sh-01",
+        "deliveredKeyIds": [
+          "urn:uuid:k2000000-0000-4000-8000-000000000001",
+          "urn:uuid:k2000000-0000-4000-8000-000000000002"
+        ]
+      }
+    ]
+  },
+  "projectors": [
+    {
+      "id": "proj-sh-01",
+      "name": "IMB-SH-Hall-3",
+      "venue": "Shanghai Grand Cinema",
+      "certThumbprint": "sha256:tp-sh01",
+      "inRelease": true
+    }
+  ]
+}
