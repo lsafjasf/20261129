@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatialbus"
+version = "0.1.0"
+description = "Per-listener HRTF, speaker and crosstalk transfer-matrix analysis"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+spatialbus = "spatialbus.cli:main"
+
+[tool.setuptools]
+packages = ["spatialbus"]
