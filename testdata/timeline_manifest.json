@@ -1,0 +1,36 @@
+{
+  "clips": [
+    {
+      "id": "C.m2ts",
+      "videoStartPTS": 0,
+      "videoEndPTS": 9000000,
+      "audio": [
+        {
+          "pid": 1100,
+          "codec": "ac3",
+          "sampleRateHz": 48000,
+          "samplesPerFrame": 1536,
+          "prerollFrames": 1,
+          "firstFramePTS": 0,
+          "lastFrameEndPTS": 8985600
+        }
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "id": "gap.mpls",
+      "items": [
+        { "clipId": "C.m2ts", "inTime45k": 0, "outTime45k": 900000, "seamless": true },
+        { "clipId": "C.m2ts", "inTime45k": 1000000, "outTime45k": 2000000, "seamless": true }
+      ]
+    },
+    {
+      "id": "overlap.mpls",
+      "items": [
+        { "clipId": "C.m2ts", "inTime45k": 0, "outTime45k": 1100000, "seamless": true },
+        { "clipId": "C.m2ts", "inTime45k": 1000000, "outTime45k": 2000000, "seamless": true }
+      ]
+    }
+  ]
+}

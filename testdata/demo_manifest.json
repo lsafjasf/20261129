@@ -1,0 +1,83 @@
+{
+  "clips": [
+    {
+      "id": "00001.m2ts",
+      "videoStartPTS": 0,
+      "videoEndPTS": 9000000,
+      "audio": [
+        {
+          "pid": 1100,
+          "codec": "ac3",
+          "sampleRateHz": 48000,
+          "samplesPerFrame": 1536,
+          "prerollFrames": 1,
+          "firstFramePTS": 0,
+          "lastFrameEndPTS": 8985600
+        }
+      ]
+    },
+    {
+      "id": "00002.m2ts",
+      "videoStartPTS": 9000000,
+      "videoEndPTS": 18000000,
+      "audio": [
+        {
+          "pid": 1100,
+          "codec": "ac3",
+          "sampleRateHz": 48000,
+          "samplesPerFrame": 1536,
+          "prerollFrames": 1,
+          "firstFramePTS": 9000000,
+          "lastFrameEndPTS": 17985600
+        }
+      ]
+    },
+    {
+      "id": "00800.m2ts",
+      "videoStartPTS": 5000000,
+      "videoEndPTS": 7000000,
+      "audio": [
+        {
+          "pid": 1100,
+          "codec": "ac3",
+          "sampleRateHz": 48000,
+          "samplesPerFrame": 1536,
+          "prerollFrames": 1,
+          "firstFramePTS": 5000000,
+          "lastFrameEndPTS": 6991200
+        }
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "id": "00000.mpls",
+      "items": [
+        { "clipId": "00001.m2ts", "inTime45k": 0, "outTime45k": 2250000, "seamless": true },
+        { "clipId": "00002.m2ts", "inTime45k": 4500000, "outTime45k": 9000000, "seamless": true }
+      ]
+    },
+    {
+      "id": "00001.mpls",
+      "items": [
+        { "clipId": "00001.m2ts", "inTime45k": 0, "outTime45k": 2250000, "seamless": true },
+        { "clipId": "00800.m2ts", "inTime45k": 2500000, "outTime45k": 3500000, "seamless": true },
+        { "clipId": "00002.m2ts", "inTime45k": 4500000, "outTime45k": 9000000, "seamless": true }
+      ]
+    },
+    {
+      "id": "00002.mpls",
+      "items": [
+        { "clipId": "00001.m2ts", "inTime45k": 100000, "outTime45k": 2250000, "seamless": true },
+        { "clipId": "00800.m2ts", "inTime45k": 2500000, "outTime45k": 3500000, "seamless": true },
+        { "clipId": "00002.m2ts", "inTime45k": 4500000, "outTime45k": 9000000, "seamless": true }
+      ]
+    },
+    {
+      "id": "00003.mpls",
+      "items": [
+        { "clipId": "00800.m2ts", "inTime45k": 2500000, "outTime45k": 2550000, "seamless": true }
+      ]
+    }
+  ]
+}

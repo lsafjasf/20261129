@@ -1,0 +1,52 @@
+{
+  "clips": [
+    {
+      "id": "A.m2ts",
+      "videoStartPTS": 0,
+      "videoEndPTS": 4500000,
+      "audio": [
+        {
+          "pid": 1100,
+          "codec": "ac3",
+          "sampleRateHz": 48000,
+          "samplesPerFrame": 1536,
+          "prerollFrames": 1,
+          "firstFramePTS": 0,
+          "lastFrameEndPTS": 4492800
+        }
+      ]
+    },
+    {
+      "id": "B.m2ts",
+      "videoStartPTS": 4500000,
+      "videoEndPTS": 9000000,
+      "audio": [
+        {
+          "pid": 1100,
+          "codec": "ac3",
+          "sampleRateHz": 48000,
+          "samplesPerFrame": 1536,
+          "prerollFrames": 1,
+          "firstFramePTS": 4500000,
+          "lastFrameEndPTS": 8992800
+        }
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "id": "theatrical.mpls",
+      "items": [
+        { "clipId": "A.m2ts", "inTime45k": 0, "outTime45k": 2250000, "seamless": true },
+        { "clipId": "B.m2ts", "inTime45k": 2250000, "outTime45k": 4500000, "seamless": true }
+      ]
+    },
+    {
+      "id": "extended.mpls",
+      "items": [
+        { "clipId": "A.m2ts", "inTime45k": 0, "outTime45k": 2250000, "seamless": true },
+        { "clipId": "B.m2ts", "inTime45k": 2250000, "outTime45k": 4500000, "seamless": true }
+      ]
+    }
+  ]
+}
